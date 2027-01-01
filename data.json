@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 05:01",
+  "generated": "2027-01-01 02:00",
   "schema_version": 1,
   "inflow": {
     "DK": {
@@ -422,6 +422,20 @@
         70.136,
         31.22,
         5.649
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "KY": {
@@ -718,6 +732,20 @@
         17.48,
         4.266,
         1.271
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "NPL": {
@@ -1182,6 +1210,20 @@
         75.57,
         40.14,
         15.63
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "THREE": {
@@ -1478,6 +1520,20 @@
         163.186,
         75.626,
         22.55
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "PS": {
@@ -1788,6 +1844,20 @@
         103.57,
         32.08,
         0.0
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     }
   },
@@ -2212,6 +2282,20 @@
         78.32,
         30.869,
         8.419
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "KY": {
@@ -2522,6 +2606,20 @@
         22.782,
         2.932,
         6.963
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "NPL": {
@@ -2986,6 +3084,20 @@
         55.7,
         39.67,
         22.35
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "THREE": {
@@ -3296,6 +3408,20 @@
         156.802,
         73.471,
         37.732
+      ],
+      "y70": [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "PS": {
@@ -3606,6 +3732,20 @@
         157.42,
         15.72,
         11.72
+      ],
+      "y70": [
+        0.58,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     }
   },
@@ -5396,6 +5536,20 @@
         266.48,
         275.61,
         254.73
+      ],
+      "y70": [
+        253.69,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     }
   },
@@ -5403,7 +5557,7 @@
     "DK": "2026-12-31",
     "KY": "2026-12-31",
     "NPL": "2026-12-31",
-    "PS": "2026-12-31",
+    "PS": "2027-01-01",
     "THREE": "2026-12-31"
   }
 }
